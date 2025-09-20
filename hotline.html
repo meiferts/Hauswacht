@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hotline & IVR – HausWacht by Meiferts</title>
+<meta name="description" content="Skript & Flows für die telefonische Erreichbarkeit inkl. IVR.">
+<link rel="stylesheet" href="/assets/css/styles.css">
+<link rel="icon" href="/assets/img/favicon.png">
+</head>
+<body>
+<header class="site-header">
+  <a href="/" class="logo">HausWacht by Meiferts</a>
+  <nav class="nav">
+    <a href="/hauswacht.html">Leistungsübersicht</a>
+    <a href="/preise.html">Preise</a>
+    <a href="/sla.html">SLA</a>
+    <a href="/hotline.html">Hotline/IVR</a>
+    <a href="/contact.html">Kontakt</a>
+  </nav>
+  <button class="nav-toggle" aria-label="Menü öffnen" aria-expanded="false">☰</button>
+</header>
+<main class="content">
+
+<section class="page">
+<h1>Hotline & IVR</h1>
+<p>So erreichst du uns und so läuft die Anrufsteuerung (IVR) ab. Diese Texte kannst du 1:1 in deine VoIP-Anlage übernehmen.</p>
+
+<h2>Ansagetexte</h2>
+<pre>
+Begrüßung (DE):
+„Willkommen bei HausWacht by Meiferts, dem Notdienst im Auftrag Ihrer Hausverwaltung.
+Für Wasserschaden drücken Sie bitte die 1. Für Strom/Heizung die 2. Für Einbruch/Glas die 3. Für Sonstiges die 4.“
+
+Nachtmodus/Queue:
+„Bitte bleiben Sie am Apparat. Wir verbinden Sie mit der nächsten freien Notdienstleitung.“
+
+Abwesenheit:
+„Aktuell sind alle Leitungen belegt. Hinterlassen Sie bitte nach dem Ton eine Nachricht mit
+Name, Adresse, Rückrufnummer und Problemkategorie. Wir rufen in Kürze zurück.“
+</pre>
+
+<h2>IVR-Flow (Kurz)</h2>
+<ul>
+  <li>1 – Wasser/Abwasser → Triage „ROT“ → Bereitschaft Sanitär</li>
+  <li>2 – Strom/Heizung → Sicherungs-Check → Bereitschaft Elektro/Heizung</li>
+  <li>3 – Einbruch/Glas/Tür → Polizei/Glas/Schlüsseldienst gemäß Freigabe</li>
+  <li>4 – Sonstiges → Agent → Einstufung nach Matrix</li>
+</ul>
+
+<h2>Rufnummern</h2>
+<p>Standard: Weiterleitung Ihrer Servicenummer außerhalb der Öffnungszeiten auf unsere Hotline.
+Optional: Dedizierte DDI pro Objekt oder Mandant.</p>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p>© 2025 HausWacht by Meiferts. Alle Rechte vorbehalten.</p>
+    <nav class="footer-nav">
+      <a href="/impressum.html">Impressum</a>
+      <a href="/datenschutz.html">Datenschutz</a>
+      <a href="/agb.html">AGB</a>
+      <a href="/avv.html">AV-Vertrag</a>
+    </nav>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>
+</body>
+</html>
